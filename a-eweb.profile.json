@@ -1,0 +1,55 @@
+{
+  "site": "islaindahretreat",
+  "originalUrl": "https://islaindahretreat.com/",
+  "originalDomain": "islaindahretreat.com",
+  "siteType": "single-page",
+  "industry": "wellness-retreat",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": {
+    "logoFont": "Cormorant Garamond",
+    "allowed": ["Cormorant Garamond"],
+    "maxFamilies": 1
+  },
+  "colours": {
+    "brand": ["#073c34", "#d7bc73"],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "sticky",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 56,
+    "maxSectionPaddingPx": 64,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "subtle",
+    "allowPinnedSections": false,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "#9 Editorial / Luxury Minimalism",
+    "supporting": ["#100 Coastal Minimalism"],
+    "layout": ["#63 Split-Screen Layout", "#62 Asymmetric Grid"],
+    "interaction": ["#71 Micro-interaction-Driven"]
+  },
+  "notes": [
+    "Single Cormorant Garamond family throughout, matching the original headings and logo character.",
+    "Original local WebP assets only; no generated imagery.",
+    "No eyebrow headings, number labels, playback controls, section gaps, or pinned motion."
+  ]
+}

@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+.vercel/
+qa/
+audit/
+assets-original/
+playwright-report/
+test-results/
+*.log
+.env*
+.DS_Store

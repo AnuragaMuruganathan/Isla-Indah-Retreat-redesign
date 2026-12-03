@@ -1,0 +1,28 @@
+{
+  "site": "islaindahretreat",
+  "industry": "wellness-retreat",
+  "style": {
+    "primary": "#9 Editorial / Luxury Minimalism",
+    "supporting": ["#100 Coastal Minimalism"],
+    "layout": ["#63 Split-Screen Layout", "#62 Asymmetric Grid"],
+    "interaction": ["#71 Micro-interaction-Driven"]
+  },
+  "fonts": ["Cormorant Garamond"],
+  "palette": ["#073c34", "#d7bc73", "#f5f0e6", "#fffdf8"],
+  "hero": "split screen: editorial booking panel on forest green beside a gently crossfading bay, yoga and island photography window",
+  "sections": [
+    "split hero with calm image crossfade",
+    "three retreat package editorial cards",
+    "activity tabs beside a single large experience photograph",
+    "one large boutique stay beside two compact room stories",
+    "breakfast photograph and concise dining list",
+    "gold seasonal offer beside a forest guest quotation",
+    "asymmetric island photography mosaic",
+    "transfer guidance beside a wide Lembongan photograph",
+    "compact contact and short footer"
+  ],
+  "motifs": ["soft bay-curve image edge derived from the Lembongan shoreline"],
+  "components": ["HeroCrossfade", "ExperienceTabs", "RoomEditorial", "ExpandingHeader"],
+  "header": "sticky, original circular logo and wordmark left, sentence-case navigation right, mobile menu expands in document flow",
+  "footer": "compact forest grid with original logo, anchor links and contact details"
+}
